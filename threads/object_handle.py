@@ -77,6 +77,7 @@ class SubtitleHandleThread(QThread):
             self.success = True
         except Exception as e:
             print(e)
+            self.parent_.current_video["subtitle_object"] = None
             self.parent_.current_video["subtitles_display"] = None
 
         self.display_subtitles.emit()
