@@ -4,3 +4,5 @@
 /lib/merging.zip
 /lib/merging/imageio_ffmpeg/binaries/
 __pycache__/
+config.bat
+node_modules
